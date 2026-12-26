@@ -1,4 +1,4 @@
-# RLSF: Fine-Tuning LLMs via Symbolic Feedback复现与机制分析代码库
+# RLSF: Fine-Tuning LLMs via Symbolic Feedback
 
 本仓库是ECAI 2025论文RLSF: Fine-Tuning LLMs via Symbolic Feedback的完整复现与机制消融分析代码库。传统基于序列级标量奖励的强化学习微调难以在长序列生成中精确定位局部语法或领域规则错误。RLSF调用编译器、化学信息学工具与计算机代数系统等外部不可微符号推理器生成错误诊断证明。分词器字符偏移映射将该诊断证明转换为BPE子词级稠密奖励向量，并结合广义优势估计驱动近端策略优化更新。
 
