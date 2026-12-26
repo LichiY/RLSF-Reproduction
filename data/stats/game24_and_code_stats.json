@@ -1,0 +1,32 @@
+{
+  "game24_and_hard24": {
+    "all_count": 1362,
+    "train_800_900_count": 101,
+    "train_801_900_count": 100,
+    "test_901_1000_count": 100,
+    "ext_hard24_1001_1100_count": 100,
+    "train_amt_mean_s": 9.518,
+    "test_amt_mean_s": 10.602,
+    "ext_hard24_amt_mean_s": 12.152,
+    "sympy_verified_puzzles": 301
+  },
+  "ext_code": {
+    "mbpp_full": {
+      "train": 374,
+      "validation": 90,
+      "prompt": 10,
+      "test": 500
+    },
+    "mbpp_sanitized": {
+      "train": 120,
+      "validation": 43,
+      "prompt": 7,
+      "test": 257
+    },
+    "humaneval": {
+      "test": 164
+    },
+    "mbpp_sanitized_test_exec_verified": "257/257",
+    "humaneval_test_exec_verified": "164/164"
+  }
+}

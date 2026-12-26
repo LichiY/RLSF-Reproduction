@@ -1,0 +1,13 @@
+{
+  "total_problems": 677,
+  "total_pairs": 16326,
+  "testp_problems": 158,
+  "testp_pairs": 1778,
+  "train_all_problems": 519,
+  "train_all_pairs": 14548,
+  "train_controlled_count": 600,
+  "train_controlled_unique_problems": 314,
+  "train_controlled_gold_compile_rate": "600/600 (100.0%)",
+  "testp_eval_subset_count": 200,
+  "testp_eval_subset_gold_compilable": "196/200"
+}

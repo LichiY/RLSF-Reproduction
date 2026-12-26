@@ -1,0 +1,44 @@
+{
+  "molecule_generation": {
+    "orig_train_raw_count": 56498,
+    "orig_dev_raw_count": 1269,
+    "orig_test_full_count": 2493,
+    "orig_test_rdkit_valid_count": 2493,
+    "orig_test_subset_200_count": 200,
+    "multi_total_valid": 2276,
+    "multi_train_count": 2067,
+    "multi_val_count": 70,
+    "multi_test_count": 139,
+    "train_controlled_count": 600,
+    "test_controlled_count": 200,
+    "zero_input_leakage_verified": true
+  },
+  "forward_synthesis": {
+    "orig_train_raw_count": 971809,
+    "orig_dev_raw_count": 2049,
+    "orig_test_full_count": 4062,
+    "orig_test_rdkit_valid_count": 4062,
+    "orig_test_subset_200_count": 200,
+    "multi_total_valid": 14567,
+    "multi_train_count": 12760,
+    "multi_val_count": 581,
+    "multi_test_count": 1226,
+    "train_controlled_count": 600,
+    "test_controlled_count": 200,
+    "zero_input_leakage_verified": true
+  },
+  "retrosynthesis": {
+    "orig_train_raw_count": 941735,
+    "orig_dev_raw_count": 2092,
+    "orig_test_full_count": 4156,
+    "orig_test_rdkit_valid_count": 4156,
+    "orig_test_subset_200_count": 200,
+    "multi_total_valid": 83992,
+    "multi_train_count": 73909,
+    "multi_val_count": 3382,
+    "multi_test_count": 6701,
+    "train_controlled_count": 600,
+    "test_controlled_count": 200,
+    "zero_input_leakage_verified": true
+  }
+}

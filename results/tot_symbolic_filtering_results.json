@@ -1,0 +1,454 @@
+{
+  "experiment": "tot_training_and_inference_symbolic_filtering",
+  "paper_section_verified": "Section 7 Future Work: combining RLSF fine-tuning with multi-step symbolic feedback during inference",
+  "gpu_guard": {
+    "cuda_visible_devices": "1",
+    "device_name": "NVIDIA GeForce RTX 3090",
+    "total_memory_gb": 23.561,
+    "capped_memory_gb": 22.383,
+    "tmpdir": "./tmp",
+    "torch_version": "2.8.0+cu128",
+    "cuda_version": "12.8"
+  },
+  "tot_beam_width": 5,
+  "models": {
+    "gemma_2b_it": {
+      "model_name": "google/gemma-2b-it",
+      "standard_test_901_1000": {
+        "zero_shot_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 0,
+            "num_puzzles": 100,
+            "success_rate_pct": 0.0,
+            "search_wall_sec": 135.94,
+            "total_proposed_lines": 1923,
+            "unique_value_states": 281
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 0,
+            "num_puzzles": 100,
+            "success_rate_pct": 0.0,
+            "search_wall_sec": 29.32,
+            "sympy_filter_overhead_sec": 0.2325,
+            "filtered_out_illegal_steps": 309,
+            "unique_value_states": 0
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "sft_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 18,
+            "num_puzzles": 100,
+            "success_rate_pct": 18.0,
+            "search_wall_sec": 268.94,
+            "total_proposed_lines": 4631,
+            "unique_value_states": 1038
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 18,
+            "num_puzzles": 100,
+            "success_rate_pct": 18.0,
+            "search_wall_sec": 245.9,
+            "sympy_filter_overhead_sec": 2.2682,
+            "filtered_out_illegal_steps": 368,
+            "unique_value_states": 987
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rl_boolean_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 18,
+            "num_puzzles": 100,
+            "success_rate_pct": 18.0,
+            "search_wall_sec": 574.85,
+            "total_proposed_lines": 4619,
+            "unique_value_states": 1123
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 18,
+            "num_puzzles": 100,
+            "success_rate_pct": 18.0,
+            "search_wall_sec": 17.54,
+            "sympy_filter_overhead_sec": 2.2788,
+            "filtered_out_illegal_steps": 590,
+            "unique_value_states": 1024
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rlsf_any_overlap_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 20,
+            "num_puzzles": 100,
+            "success_rate_pct": 20.0,
+            "search_wall_sec": 286.59,
+            "total_proposed_lines": 4864,
+            "unique_value_states": 1072
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 20,
+            "num_puzzles": 100,
+            "success_rate_pct": 20.0,
+            "search_wall_sec": 10.43,
+            "sympy_filter_overhead_sec": 2.3941,
+            "filtered_out_illegal_steps": 503,
+            "unique_value_states": 1008
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rlsf_majority_overlap_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 14,
+            "num_puzzles": 100,
+            "success_rate_pct": 14.0,
+            "search_wall_sec": 296.99,
+            "total_proposed_lines": 4978,
+            "unique_value_states": 1152
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 14,
+            "num_puzzles": 100,
+            "success_rate_pct": 14.0,
+            "search_wall_sec": 283.68,
+            "sympy_filter_overhead_sec": 2.467,
+            "filtered_out_illegal_steps": 495,
+            "unique_value_states": 1097
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "joint_synergy_over_zeroshot_pure_pct": 14.0
+      },
+      "hard_ood_test_1001_1100": {
+        "zero_shot_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 0,
+            "num_puzzles": 100,
+            "success_rate_pct": 0.0,
+            "search_wall_sec": 119.52,
+            "total_proposed_lines": 2053,
+            "unique_value_states": 206
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 0,
+            "num_puzzles": 100,
+            "success_rate_pct": 0.0,
+            "search_wall_sec": 28.66,
+            "sympy_filter_overhead_sec": 0.2372,
+            "filtered_out_illegal_steps": 343,
+            "unique_value_states": 0
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "sft_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 12,
+            "num_puzzles": 100,
+            "success_rate_pct": 12.0,
+            "search_wall_sec": 261.8,
+            "total_proposed_lines": 4741,
+            "unique_value_states": 1074
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 12,
+            "num_puzzles": 100,
+            "success_rate_pct": 12.0,
+            "search_wall_sec": 253.47,
+            "sympy_filter_overhead_sec": 2.3346,
+            "filtered_out_illegal_steps": 401,
+            "unique_value_states": 1024
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rl_boolean_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 14,
+            "num_puzzles": 100,
+            "success_rate_pct": 14.0,
+            "search_wall_sec": 383.15,
+            "total_proposed_lines": 4685,
+            "unique_value_states": 1161
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 15,
+            "num_puzzles": 100,
+            "success_rate_pct": 15.0,
+            "search_wall_sec": 17.17,
+            "sympy_filter_overhead_sec": 2.3471,
+            "filtered_out_illegal_steps": 596,
+            "unique_value_states": 1075
+          },
+          "inference_filter_gain_solved": 1,
+          "inference_filter_gain_pct": 1.0
+        },
+        "rlsf_any_overlap_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 17,
+            "num_puzzles": 100,
+            "success_rate_pct": 17.0,
+            "search_wall_sec": 192.11,
+            "total_proposed_lines": 5028,
+            "unique_value_states": 1129
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 17,
+            "num_puzzles": 100,
+            "success_rate_pct": 17.0,
+            "search_wall_sec": 10.66,
+            "sympy_filter_overhead_sec": 2.4469,
+            "filtered_out_illegal_steps": 570,
+            "unique_value_states": 1066
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rlsf_majority_overlap_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 12,
+            "num_puzzles": 100,
+            "success_rate_pct": 12.0,
+            "search_wall_sec": 200.78,
+            "total_proposed_lines": 5093,
+            "unique_value_states": 1193
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 12,
+            "num_puzzles": 100,
+            "success_rate_pct": 12.0,
+            "search_wall_sec": 10.49,
+            "sympy_filter_overhead_sec": 2.5495,
+            "filtered_out_illegal_steps": 555,
+            "unique_value_states": 1152
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "joint_synergy_over_zeroshot_pure_pct": 12.0
+      }
+    },
+    "second_open_llm": {
+      "model_name": "mistralai/Mistral-7B-v0.1",
+      "standard_test_901_1000": {
+        "zero_shot_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 0,
+            "num_puzzles": 100,
+            "success_rate_pct": 0.0,
+            "search_wall_sec": 577.04,
+            "total_proposed_lines": 4794,
+            "unique_value_states": 530
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 1,
+            "num_puzzles": 100,
+            "success_rate_pct": 1.0,
+            "search_wall_sec": 9.12,
+            "sympy_filter_overhead_sec": 0.625,
+            "filtered_out_illegal_steps": 504,
+            "unique_value_states": 142
+          },
+          "inference_filter_gain_solved": 1,
+          "inference_filter_gain_pct": 1.0
+        },
+        "sft_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 15,
+            "num_puzzles": 100,
+            "success_rate_pct": 15.0,
+            "search_wall_sec": 968.7,
+            "total_proposed_lines": 4884,
+            "unique_value_states": 1122
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 15,
+            "num_puzzles": 100,
+            "success_rate_pct": 15.0,
+            "search_wall_sec": 15.9,
+            "sympy_filter_overhead_sec": 2.7557,
+            "filtered_out_illegal_steps": 441,
+            "unique_value_states": 1096
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rl_boolean_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 6,
+            "num_puzzles": 100,
+            "success_rate_pct": 6.0,
+            "search_wall_sec": 1058.99,
+            "total_proposed_lines": 4792,
+            "unique_value_states": 1221
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 6,
+            "num_puzzles": 100,
+            "success_rate_pct": 6.0,
+            "search_wall_sec": 20.31,
+            "sympy_filter_overhead_sec": 2.3198,
+            "filtered_out_illegal_steps": 698,
+            "unique_value_states": 1145
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rlsf_any_overlap_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 19,
+            "num_puzzles": 100,
+            "success_rate_pct": 19.0,
+            "search_wall_sec": 1013.63,
+            "total_proposed_lines": 5227,
+            "unique_value_states": 1164
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 19,
+            "num_puzzles": 100,
+            "success_rate_pct": 19.0,
+            "search_wall_sec": 17.6,
+            "sympy_filter_overhead_sec": 3.7909,
+            "filtered_out_illegal_steps": 438,
+            "unique_value_states": 1109
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rlsf_majority_overlap_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 17,
+            "num_puzzles": 100,
+            "success_rate_pct": 17.0,
+            "search_wall_sec": 1161.8,
+            "total_proposed_lines": 4933,
+            "unique_value_states": 1400
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 16,
+            "num_puzzles": 100,
+            "success_rate_pct": 16.0,
+            "search_wall_sec": 1131.72,
+            "sympy_filter_overhead_sec": 2.4657,
+            "filtered_out_illegal_steps": 564,
+            "unique_value_states": 1328
+          },
+          "inference_filter_gain_solved": -1,
+          "inference_filter_gain_pct": -1.0
+        },
+        "joint_synergy_over_zeroshot_pure_pct": 16.0
+      },
+      "hard_ood_test_1001_1100": {
+        "zero_shot_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 0,
+            "num_puzzles": 100,
+            "success_rate_pct": 0.0,
+            "search_wall_sec": 302.05,
+            "total_proposed_lines": 4743,
+            "unique_value_states": 489
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 0,
+            "num_puzzles": 100,
+            "success_rate_pct": 0.0,
+            "search_wall_sec": 7.03,
+            "sympy_filter_overhead_sec": 0.4746,
+            "filtered_out_illegal_steps": 424,
+            "unique_value_states": 96
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "sft_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 15,
+            "num_puzzles": 100,
+            "success_rate_pct": 15.0,
+            "search_wall_sec": 592.91,
+            "total_proposed_lines": 4932,
+            "unique_value_states": 1137
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 15,
+            "num_puzzles": 100,
+            "success_rate_pct": 15.0,
+            "search_wall_sec": 13.5,
+            "sympy_filter_overhead_sec": 2.455,
+            "filtered_out_illegal_steps": 426,
+            "unique_value_states": 1125
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rl_boolean_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 6,
+            "num_puzzles": 100,
+            "success_rate_pct": 6.0,
+            "search_wall_sec": 719.17,
+            "total_proposed_lines": 4847,
+            "unique_value_states": 1183
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 6,
+            "num_puzzles": 100,
+            "success_rate_pct": 6.0,
+            "search_wall_sec": 17.96,
+            "sympy_filter_overhead_sec": 2.3432,
+            "filtered_out_illegal_steps": 734,
+            "unique_value_states": 1103
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rlsf_any_overlap_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 12,
+            "num_puzzles": 100,
+            "success_rate_pct": 12.0,
+            "search_wall_sec": 659.23,
+            "total_proposed_lines": 5191,
+            "unique_value_states": 1197
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 12,
+            "num_puzzles": 100,
+            "success_rate_pct": 12.0,
+            "search_wall_sec": 14.6,
+            "sympy_filter_overhead_sec": 2.4545,
+            "filtered_out_illegal_steps": 390,
+            "unique_value_states": 1148
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "rlsf_majority_overlap_tot": {
+          "pure_model_scoring_top5": {
+            "solved_count": 12,
+            "num_puzzles": 100,
+            "success_rate_pct": 12.0,
+            "search_wall_sec": 849.06,
+            "total_proposed_lines": 4994,
+            "unique_value_states": 1434
+          },
+          "sympy_filtered_top5": {
+            "solved_count": 12,
+            "num_puzzles": 100,
+            "success_rate_pct": 12.0,
+            "search_wall_sec": 15.18,
+            "sympy_filter_overhead_sec": 2.3407,
+            "filtered_out_illegal_steps": 526,
+            "unique_value_states": 1362
+          },
+          "inference_filter_gain_solved": 0,
+          "inference_filter_gain_pct": 0.0
+        },
+        "joint_synergy_over_zeroshot_pure_pct": 12.0
+      }
+    }
+  }
+}

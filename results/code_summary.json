@@ -1,0 +1,1346 @@
+{
+  "gpu_device": "NVIDIA GeForce RTX 3090",
+  "cuda_visible_devices": "0",
+  "tmpdir": "./tmp",
+  "result_files": {
+    "exp1_spoc_deepseek_full1778": "./results/spoc_deepseek_results.json",
+    "exp2_spoc_second_model_full1778": "./results/spoc_codegemma_results.json",
+    "exp3_popen_and_python_ext": "./results/python_and_latency_results.json",
+    "exp4_errors_and_traces": "./results/code_diagnostics.json"
+  },
+  "exp1_headline_spoc_deepseek_1778": {
+    "zero_shot": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 717,
+      "pass1_hit_count": 305,
+      "fcorr_exact_sum": 471.908376,
+      "passed_testcases_total": 21971,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 40.33,
+      "fcorr_acc_pct": 26.54,
+      "pass_at_1_pct": 17.15,
+      "mean_response_tokens": 370.01,
+      "generation_sec": 2879.68,
+      "eval_popen_sec": 133.57,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 305,
+        "failed_total_count": 1473,
+        "categories": {
+          "syntax_error": {
+            "count": 966,
+            "failed_denominator": 1473,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 65.58,
+            "share_of_total_pct": 54.33
+          },
+          "undeclared_or_type_error": {
+            "count": 95,
+            "failed_denominator": 1473,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 6.45,
+            "share_of_total_pct": 5.34
+          },
+          "runtime_crash_or_timeout": {
+            "count": 55,
+            "failed_denominator": 1473,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 3.73,
+            "share_of_total_pct": 3.09
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 357,
+            "failed_denominator": 1473,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 24.24,
+            "share_of_total_pct": 20.08
+          }
+        }
+      }
+    },
+    "sft": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 1417,
+      "pass1_hit_count": 687,
+      "fcorr_exact_sum": 962.584186,
+      "passed_testcases_total": 44891,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 79.7,
+      "fcorr_acc_pct": 54.14,
+      "pass_at_1_pct": 38.64,
+      "mean_response_tokens": 287.05,
+      "generation_sec": 1718.52,
+      "eval_popen_sec": 122.74,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 687,
+        "failed_total_count": 1091,
+        "categories": {
+          "syntax_error": {
+            "count": 165,
+            "failed_denominator": 1091,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 15.12,
+            "share_of_total_pct": 9.28
+          },
+          "undeclared_or_type_error": {
+            "count": 196,
+            "failed_denominator": 1091,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 17.97,
+            "share_of_total_pct": 11.02
+          },
+          "runtime_crash_or_timeout": {
+            "count": 102,
+            "failed_denominator": 1091,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 9.35,
+            "share_of_total_pct": 5.74
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 628,
+            "failed_denominator": 1091,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 57.56,
+            "share_of_total_pct": 35.32
+          }
+        }
+      }
+    },
+    "rl_boolean_success": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 1361,
+      "pass1_hit_count": 667,
+      "fcorr_exact_sum": 926.060025,
+      "passed_testcases_total": 43148,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 76.55,
+      "fcorr_acc_pct": 52.08,
+      "pass_at_1_pct": 37.51,
+      "mean_response_tokens": 286.39,
+      "generation_sec": 1819.61,
+      "eval_popen_sec": 119.89,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 667,
+        "failed_total_count": 1111,
+        "categories": {
+          "syntax_error": {
+            "count": 202,
+            "failed_denominator": 1111,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 18.18,
+            "share_of_total_pct": 11.36
+          },
+          "undeclared_or_type_error": {
+            "count": 215,
+            "failed_denominator": 1111,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 19.35,
+            "share_of_total_pct": 12.09
+          },
+          "runtime_crash_or_timeout": {
+            "count": 95,
+            "failed_denominator": 1111,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 8.55,
+            "share_of_total_pct": 5.34
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 599,
+            "failed_denominator": 1111,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 53.92,
+            "share_of_total_pct": 33.69
+          }
+        }
+      }
+    },
+    "rl_boolean_compiler": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 1410,
+      "pass1_hit_count": 687,
+      "fcorr_exact_sum": 955.746637,
+      "passed_testcases_total": 44501,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 79.3,
+      "fcorr_acc_pct": 53.75,
+      "pass_at_1_pct": 38.64,
+      "mean_response_tokens": 285.23,
+      "generation_sec": 1323.39,
+      "eval_popen_sec": 131.32,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 687,
+        "failed_total_count": 1091,
+        "categories": {
+          "syntax_error": {
+            "count": 159,
+            "failed_denominator": 1091,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 14.57,
+            "share_of_total_pct": 8.94
+          },
+          "undeclared_or_type_error": {
+            "count": 209,
+            "failed_denominator": 1091,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 19.16,
+            "share_of_total_pct": 11.75
+          },
+          "runtime_crash_or_timeout": {
+            "count": 108,
+            "failed_denominator": 1091,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 9.9,
+            "share_of_total_pct": 6.07
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 615,
+            "failed_denominator": 1091,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 56.37,
+            "share_of_total_pct": 34.59
+          }
+        }
+      }
+    },
+    "rlsf": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 1456,
+      "pass1_hit_count": 705,
+      "fcorr_exact_sum": 989.912505,
+      "passed_testcases_total": 45798,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 81.89,
+      "fcorr_acc_pct": 55.68,
+      "pass_at_1_pct": 39.65,
+      "mean_response_tokens": 286.53,
+      "generation_sec": 1350.43,
+      "eval_popen_sec": 150.54,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 705,
+        "failed_total_count": 1073,
+        "categories": {
+          "syntax_error": {
+            "count": 150,
+            "failed_denominator": 1073,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 13.98,
+            "share_of_total_pct": 8.44
+          },
+          "undeclared_or_type_error": {
+            "count": 172,
+            "failed_denominator": 1073,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 16.03,
+            "share_of_total_pct": 9.67
+          },
+          "runtime_crash_or_timeout": {
+            "count": 104,
+            "failed_denominator": 1073,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 9.69,
+            "share_of_total_pct": 5.85
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 647,
+            "failed_denominator": 1073,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 60.3,
+            "share_of_total_pct": 36.39
+          }
+        }
+      }
+    },
+    "paper_table1_table4_reference": {
+      "zero_shot": {
+        "comp_acc_pct": 0.0,
+        "fcorr_acc_pct": 0.0,
+        "pass_at_1_pct": 0.0
+      },
+      "sft": {
+        "comp_acc_pct": 2.19,
+        "fcorr_acc_pct": 1.9,
+        "pass_at_1_pct": 1.63
+      },
+      "rl_boolean_success": {
+        "comp_acc_pct": 19.12,
+        "fcorr_acc_pct": 6.92,
+        "pass_at_1_pct": 3.43
+      },
+      "rl_boolean_compiler": {
+        "comp_acc_pct": 19.97,
+        "fcorr_acc_pct": 8.07,
+        "pass_at_1_pct": 3.88
+      },
+      "rlsf": {
+        "comp_acc_pct": 38.92,
+        "fcorr_acc_pct": 25.89,
+        "pass_at_1_pct": 14.51
+      }
+    }
+  },
+  "exp2_headline_spoc_second_model_1778": {
+    "zero_shot": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 4,
+      "pass1_hit_count": 0,
+      "fcorr_exact_sum": 1.752592,
+      "passed_testcases_total": 68,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 0.22,
+      "fcorr_acc_pct": 0.1,
+      "pass_at_1_pct": 0.0,
+      "mean_response_tokens": 305.7,
+      "generation_sec": 1426.78,
+      "eval_popen_sec": 106.8,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 0,
+        "failed_total_count": 1778,
+        "categories": {
+          "syntax_error": {
+            "count": 1523,
+            "failed_denominator": 1778,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 85.66,
+            "share_of_total_pct": 85.66
+          },
+          "undeclared_or_type_error": {
+            "count": 251,
+            "failed_denominator": 1778,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 14.12,
+            "share_of_total_pct": 14.12
+          },
+          "runtime_crash_or_timeout": {
+            "count": 0,
+            "failed_denominator": 1778,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 0.0,
+            "share_of_total_pct": 0.0
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 4,
+            "failed_denominator": 1778,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 0.22,
+            "share_of_total_pct": 0.22
+          }
+        }
+      }
+    },
+    "sft": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 1424,
+      "pass1_hit_count": 791,
+      "fcorr_exact_sum": 1035.589204,
+      "passed_testcases_total": 47915,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 80.09,
+      "fcorr_acc_pct": 58.24,
+      "pass_at_1_pct": 44.49,
+      "mean_response_tokens": 282.29,
+      "generation_sec": 1331.71,
+      "eval_popen_sec": 145.16,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 791,
+        "failed_total_count": 987,
+        "categories": {
+          "syntax_error": {
+            "count": 130,
+            "failed_denominator": 987,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 13.17,
+            "share_of_total_pct": 7.31
+          },
+          "undeclared_or_type_error": {
+            "count": 224,
+            "failed_denominator": 987,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 22.7,
+            "share_of_total_pct": 12.6
+          },
+          "runtime_crash_or_timeout": {
+            "count": 89,
+            "failed_denominator": 987,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 9.02,
+            "share_of_total_pct": 5.01
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 544,
+            "failed_denominator": 987,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 55.12,
+            "share_of_total_pct": 30.6
+          }
+        }
+      }
+    },
+    "rl_boolean_compiler": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 1403,
+      "pass1_hit_count": 770,
+      "fcorr_exact_sum": 1020.161419,
+      "passed_testcases_total": 46936,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 78.91,
+      "fcorr_acc_pct": 57.38,
+      "pass_at_1_pct": 43.31,
+      "mean_response_tokens": 281.35,
+      "generation_sec": 1316.63,
+      "eval_popen_sec": 151.86,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 770,
+        "failed_total_count": 1008,
+        "categories": {
+          "syntax_error": {
+            "count": 164,
+            "failed_denominator": 1008,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 16.27,
+            "share_of_total_pct": 9.22
+          },
+          "undeclared_or_type_error": {
+            "count": 211,
+            "failed_denominator": 1008,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 20.93,
+            "share_of_total_pct": 11.87
+          },
+          "runtime_crash_or_timeout": {
+            "count": 83,
+            "failed_denominator": 1008,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 8.23,
+            "share_of_total_pct": 4.67
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 550,
+            "failed_denominator": 1008,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 54.56,
+            "share_of_total_pct": 30.93
+          }
+        }
+      }
+    },
+    "rlsf": {
+      "num_samples": 1778,
+      "num_problems": 158,
+      "denominator": 1778,
+      "comp_hit_count": 1488,
+      "pass1_hit_count": 816,
+      "fcorr_exact_sum": 1079.573486,
+      "passed_testcases_total": 49812,
+      "total_testcases_total": 78776,
+      "comp_acc_pct": 83.69,
+      "fcorr_acc_pct": 60.72,
+      "pass_at_1_pct": 45.89,
+      "mean_response_tokens": 284.83,
+      "generation_sec": 1329.68,
+      "eval_popen_sec": 134.57,
+      "error_taxonomy": {
+        "total_samples": 1778,
+        "passed_all_count": 816,
+        "failed_total_count": 962,
+        "categories": {
+          "syntax_error": {
+            "count": 118,
+            "failed_denominator": 962,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 12.27,
+            "share_of_total_pct": 6.64
+          },
+          "undeclared_or_type_error": {
+            "count": 172,
+            "failed_denominator": 962,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 17.88,
+            "share_of_total_pct": 9.67
+          },
+          "runtime_crash_or_timeout": {
+            "count": 91,
+            "failed_denominator": 962,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 9.46,
+            "share_of_total_pct": 5.12
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 581,
+            "failed_denominator": 962,
+            "total_denominator": 1778,
+            "share_of_failures_pct": 60.4,
+            "share_of_total_pct": 32.68
+          }
+        }
+      }
+    },
+    "paper_reference": {
+      "paper_model": "code-gemma-2b",
+      "zero_shot": {
+        "comp_acc_pct": 0.0,
+        "fcorr_acc_pct": 0.0,
+        "pass_at_1_pct": 0.0
+      },
+      "sft": {
+        "comp_acc_pct": 11.31,
+        "fcorr_acc_pct": 9.87,
+        "pass_at_1_pct": 9.0
+      },
+      "rl_boolean_compiler": {
+        "comp_acc_pct": 54.89,
+        "fcorr_acc_pct": 24.71,
+        "pass_at_1_pct": 12.77
+      },
+      "rlsf": {
+        "comp_acc_pct": 63.95,
+        "fcorr_acc_pct": 41.3,
+        "pass_at_1_pct": 28.8
+      }
+    }
+  },
+  "exp2_second_model_name": "google/codegemma-2b",
+  "exp3_headline_gpp_popen_scaling": {
+    "gpp_version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
+    "cpu_logical_cores": 40,
+    "tmpdir": "./tmp",
+    "workload_total_samples": 32,
+    "compiled_samples_in_workload": 16,
+    "non_compiled_samples_in_workload": 16,
+    "serial_baseline": {
+      "total_sec_mean": 27.6119,
+      "per_sample_sec": 0.8629,
+      "per_sample_ms": 862.87,
+      "trial_total_secs": [
+        27.432,
+        27.8104,
+        27.5933
+      ]
+    },
+    "batch_scaling": {
+      "batch_1": {
+        "batch_size": 1,
+        "workload_samples": 32,
+        "num_trials": 3,
+        "serial_baseline_total_sec": 27.6119,
+        "serial_per_sample_sec": 0.8629,
+        "serial_per_sample_ms": 862.87,
+        "popen_total_sec": 27.4829,
+        "popen_per_sample_sec": 0.8588,
+        "popen_per_sample_ms": 858.84,
+        "speedup_factor": 1.0,
+        "latency_reduction_pct": 0.47,
+        "trial_total_secs": [
+          27.4903,
+          27.5388,
+          27.4195
+        ]
+      },
+      "batch_4": {
+        "batch_size": 4,
+        "workload_samples": 32,
+        "num_trials": 3,
+        "serial_baseline_total_sec": 27.6119,
+        "serial_per_sample_sec": 0.8629,
+        "serial_per_sample_ms": 862.87,
+        "popen_total_sec": 7.5335,
+        "popen_per_sample_sec": 0.2354,
+        "popen_per_sample_ms": 235.42,
+        "speedup_factor": 3.67,
+        "latency_reduction_pct": 72.72,
+        "trial_total_secs": [
+          7.5007,
+          7.71,
+          7.3896
+        ]
+      },
+      "batch_8": {
+        "batch_size": 8,
+        "workload_samples": 32,
+        "num_trials": 3,
+        "serial_baseline_total_sec": 27.6119,
+        "serial_per_sample_sec": 0.8629,
+        "serial_per_sample_ms": 862.87,
+        "popen_total_sec": 3.9733,
+        "popen_per_sample_sec": 0.1242,
+        "popen_per_sample_ms": 124.17,
+        "speedup_factor": 6.95,
+        "latency_reduction_pct": 85.61,
+        "trial_total_secs": [
+          4.0091,
+          4.0117,
+          3.8991
+        ]
+      },
+      "batch_16": {
+        "batch_size": 16,
+        "workload_samples": 32,
+        "num_trials": 3,
+        "serial_baseline_total_sec": 27.6119,
+        "serial_per_sample_sec": 0.8629,
+        "serial_per_sample_ms": 862.87,
+        "popen_total_sec": 2.8861,
+        "popen_per_sample_sec": 0.0902,
+        "popen_per_sample_ms": 90.19,
+        "speedup_factor": 9.57,
+        "latency_reduction_pct": 89.55,
+        "trial_total_secs": [
+          3.0114,
+          2.8053,
+          2.8417
+        ]
+      },
+      "batch_32": {
+        "batch_size": 32,
+        "workload_samples": 32,
+        "num_trials": 3,
+        "serial_baseline_total_sec": 27.6119,
+        "serial_per_sample_sec": 0.8629,
+        "serial_per_sample_ms": 862.87,
+        "popen_total_sec": 1.7425,
+        "popen_per_sample_sec": 0.0545,
+        "popen_per_sample_ms": 54.45,
+        "speedup_factor": 15.85,
+        "latency_reduction_pct": 93.69,
+        "trial_total_secs": [
+          1.727,
+          1.7815,
+          1.719
+        ]
+      }
+    }
+  },
+  "exp3_headline_mbpp_257": {
+    "zero_shot": {
+      "num_samples": 257,
+      "denominator": 257,
+      "syntax_hit_count": 182,
+      "pass1_hit_count": 95,
+      "assert_exact_sum": 105.333333,
+      "passed_assertions_total": 319,
+      "total_assertions_total": 776,
+      "syntax_acc_pct": 70.82,
+      "assert_acc_pct": 40.99,
+      "pass_at_1_pct": 36.96,
+      "eval_sec": 6.48,
+      "error_taxonomy": {
+        "total_samples": 257,
+        "passed_all_count": 95,
+        "failed_total_count": 162,
+        "categories": {
+          "syntax_error": {
+            "count": 75,
+            "failed_denominator": 162,
+            "total_denominator": 257,
+            "share_of_failures_pct": 46.3,
+            "share_of_total_pct": 29.18
+          },
+          "undeclared_or_type_error": {
+            "count": 12,
+            "failed_denominator": 162,
+            "total_denominator": 257,
+            "share_of_failures_pct": 7.41,
+            "share_of_total_pct": 4.67
+          },
+          "runtime_crash_or_timeout": {
+            "count": 5,
+            "failed_denominator": 162,
+            "total_denominator": 257,
+            "share_of_failures_pct": 3.09,
+            "share_of_total_pct": 1.95
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 70,
+            "failed_denominator": 162,
+            "total_denominator": 257,
+            "share_of_failures_pct": 43.21,
+            "share_of_total_pct": 27.24
+          }
+        }
+      }
+    },
+    "sft": {
+      "num_samples": 257,
+      "denominator": 257,
+      "syntax_hit_count": 221,
+      "pass1_hit_count": 120,
+      "assert_exact_sum": 134.666667,
+      "passed_assertions_total": 408,
+      "total_assertions_total": 776,
+      "syntax_acc_pct": 85.99,
+      "assert_acc_pct": 52.4,
+      "pass_at_1_pct": 46.69,
+      "eval_sec": 6.5,
+      "error_taxonomy": {
+        "total_samples": 257,
+        "passed_all_count": 120,
+        "failed_total_count": 137,
+        "categories": {
+          "syntax_error": {
+            "count": 36,
+            "failed_denominator": 137,
+            "total_denominator": 257,
+            "share_of_failures_pct": 26.28,
+            "share_of_total_pct": 14.01
+          },
+          "undeclared_or_type_error": {
+            "count": 10,
+            "failed_denominator": 137,
+            "total_denominator": 257,
+            "share_of_failures_pct": 7.3,
+            "share_of_total_pct": 3.89
+          },
+          "runtime_crash_or_timeout": {
+            "count": 7,
+            "failed_denominator": 137,
+            "total_denominator": 257,
+            "share_of_failures_pct": 5.11,
+            "share_of_total_pct": 2.72
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 84,
+            "failed_denominator": 137,
+            "total_denominator": 257,
+            "share_of_failures_pct": 61.31,
+            "share_of_total_pct": 32.68
+          }
+        }
+      }
+    },
+    "rl_boolean": {
+      "num_samples": 257,
+      "denominator": 257,
+      "syntax_hit_count": 254,
+      "pass1_hit_count": 143,
+      "assert_exact_sum": 158.083333,
+      "passed_assertions_total": 479,
+      "total_assertions_total": 776,
+      "syntax_acc_pct": 98.83,
+      "assert_acc_pct": 61.51,
+      "pass_at_1_pct": 55.64,
+      "eval_sec": 2.42,
+      "error_taxonomy": {
+        "total_samples": 257,
+        "passed_all_count": 143,
+        "failed_total_count": 114,
+        "categories": {
+          "syntax_error": {
+            "count": 3,
+            "failed_denominator": 114,
+            "total_denominator": 257,
+            "share_of_failures_pct": 2.63,
+            "share_of_total_pct": 1.17
+          },
+          "undeclared_or_type_error": {
+            "count": 16,
+            "failed_denominator": 114,
+            "total_denominator": 257,
+            "share_of_failures_pct": 14.04,
+            "share_of_total_pct": 6.23
+          },
+          "runtime_crash_or_timeout": {
+            "count": 5,
+            "failed_denominator": 114,
+            "total_denominator": 257,
+            "share_of_failures_pct": 4.39,
+            "share_of_total_pct": 1.95
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 90,
+            "failed_denominator": 114,
+            "total_denominator": 257,
+            "share_of_failures_pct": 78.95,
+            "share_of_total_pct": 35.02
+          }
+        }
+      }
+    },
+    "rlsf": {
+      "num_samples": 257,
+      "denominator": 257,
+      "syntax_hit_count": 255,
+      "pass1_hit_count": 148,
+      "assert_exact_sum": 163.75,
+      "passed_assertions_total": 496,
+      "total_assertions_total": 776,
+      "syntax_acc_pct": 99.22,
+      "assert_acc_pct": 63.72,
+      "pass_at_1_pct": 57.59,
+      "eval_sec": 2.48,
+      "error_taxonomy": {
+        "total_samples": 257,
+        "passed_all_count": 148,
+        "failed_total_count": 109,
+        "categories": {
+          "syntax_error": {
+            "count": 2,
+            "failed_denominator": 109,
+            "total_denominator": 257,
+            "share_of_failures_pct": 1.83,
+            "share_of_total_pct": 0.78
+          },
+          "undeclared_or_type_error": {
+            "count": 12,
+            "failed_denominator": 109,
+            "total_denominator": 257,
+            "share_of_failures_pct": 11.01,
+            "share_of_total_pct": 4.67
+          },
+          "runtime_crash_or_timeout": {
+            "count": 7,
+            "failed_denominator": 109,
+            "total_denominator": 257,
+            "share_of_failures_pct": 6.42,
+            "share_of_total_pct": 2.72
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 88,
+            "failed_denominator": 109,
+            "total_denominator": 257,
+            "share_of_failures_pct": 80.73,
+            "share_of_total_pct": 34.24
+          }
+        }
+      }
+    }
+  },
+  "exp3_headline_humaneval_164": {
+    "zero_shot": {
+      "num_samples": 164,
+      "denominator": 164,
+      "syntax_hit_count": 160,
+      "pass1_hit_count": 45,
+      "assert_exact_sum": 83.068772,
+      "passed_assertions_total": 556,
+      "total_assertions_total": 1179,
+      "syntax_acc_pct": 97.56,
+      "assert_acc_pct": 50.65,
+      "pass_at_1_pct": 27.44,
+      "eval_sec": 1.77,
+      "error_taxonomy": {
+        "total_samples": 164,
+        "passed_all_count": 45,
+        "failed_total_count": 119,
+        "categories": {
+          "syntax_error": {
+            "count": 4,
+            "failed_denominator": 119,
+            "total_denominator": 164,
+            "share_of_failures_pct": 3.36,
+            "share_of_total_pct": 2.44
+          },
+          "undeclared_or_type_error": {
+            "count": 10,
+            "failed_denominator": 119,
+            "total_denominator": 164,
+            "share_of_failures_pct": 8.4,
+            "share_of_total_pct": 6.1
+          },
+          "runtime_crash_or_timeout": {
+            "count": 7,
+            "failed_denominator": 119,
+            "total_denominator": 164,
+            "share_of_failures_pct": 5.88,
+            "share_of_total_pct": 4.27
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 98,
+            "failed_denominator": 119,
+            "total_denominator": 164,
+            "share_of_failures_pct": 82.35,
+            "share_of_total_pct": 59.76
+          }
+        }
+      }
+    },
+    "sft": {
+      "num_samples": 164,
+      "denominator": 164,
+      "syntax_hit_count": 160,
+      "pass1_hit_count": 48,
+      "assert_exact_sum": 84.806256,
+      "passed_assertions_total": 572,
+      "total_assertions_total": 1179,
+      "syntax_acc_pct": 97.56,
+      "assert_acc_pct": 51.71,
+      "pass_at_1_pct": 29.27,
+      "eval_sec": 1.77,
+      "error_taxonomy": {
+        "total_samples": 164,
+        "passed_all_count": 48,
+        "failed_total_count": 116,
+        "categories": {
+          "syntax_error": {
+            "count": 4,
+            "failed_denominator": 116,
+            "total_denominator": 164,
+            "share_of_failures_pct": 3.45,
+            "share_of_total_pct": 2.44
+          },
+          "undeclared_or_type_error": {
+            "count": 10,
+            "failed_denominator": 116,
+            "total_denominator": 164,
+            "share_of_failures_pct": 8.62,
+            "share_of_total_pct": 6.1
+          },
+          "runtime_crash_or_timeout": {
+            "count": 6,
+            "failed_denominator": 116,
+            "total_denominator": 164,
+            "share_of_failures_pct": 5.17,
+            "share_of_total_pct": 3.66
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 96,
+            "failed_denominator": 116,
+            "total_denominator": 164,
+            "share_of_failures_pct": 82.76,
+            "share_of_total_pct": 58.54
+          }
+        }
+      }
+    },
+    "rl_boolean": {
+      "num_samples": 164,
+      "denominator": 164,
+      "syntax_hit_count": 163,
+      "pass1_hit_count": 44,
+      "assert_exact_sum": 76.455839,
+      "passed_assertions_total": 503,
+      "total_assertions_total": 1179,
+      "syntax_acc_pct": 99.39,
+      "assert_acc_pct": 46.62,
+      "pass_at_1_pct": 26.83,
+      "eval_sec": 2.81,
+      "error_taxonomy": {
+        "total_samples": 164,
+        "passed_all_count": 44,
+        "failed_total_count": 120,
+        "categories": {
+          "syntax_error": {
+            "count": 1,
+            "failed_denominator": 120,
+            "total_denominator": 164,
+            "share_of_failures_pct": 0.83,
+            "share_of_total_pct": 0.61
+          },
+          "undeclared_or_type_error": {
+            "count": 11,
+            "failed_denominator": 120,
+            "total_denominator": 164,
+            "share_of_failures_pct": 9.17,
+            "share_of_total_pct": 6.71
+          },
+          "runtime_crash_or_timeout": {
+            "count": 12,
+            "failed_denominator": 120,
+            "total_denominator": 164,
+            "share_of_failures_pct": 10.0,
+            "share_of_total_pct": 7.32
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 96,
+            "failed_denominator": 120,
+            "total_denominator": 164,
+            "share_of_failures_pct": 80.0,
+            "share_of_total_pct": 58.54
+          }
+        }
+      }
+    },
+    "rlsf": {
+      "num_samples": 164,
+      "denominator": 164,
+      "syntax_hit_count": 160,
+      "pass1_hit_count": 49,
+      "assert_exact_sum": 85.040401,
+      "passed_assertions_total": 581,
+      "total_assertions_total": 1179,
+      "syntax_acc_pct": 97.56,
+      "assert_acc_pct": 51.85,
+      "pass_at_1_pct": 29.88,
+      "eval_sec": 1.74,
+      "error_taxonomy": {
+        "total_samples": 164,
+        "passed_all_count": 49,
+        "failed_total_count": 115,
+        "categories": {
+          "syntax_error": {
+            "count": 4,
+            "failed_denominator": 115,
+            "total_denominator": 164,
+            "share_of_failures_pct": 3.48,
+            "share_of_total_pct": 2.44
+          },
+          "undeclared_or_type_error": {
+            "count": 14,
+            "failed_denominator": 115,
+            "total_denominator": 164,
+            "share_of_failures_pct": 12.17,
+            "share_of_total_pct": 8.54
+          },
+          "runtime_crash_or_timeout": {
+            "count": 7,
+            "failed_denominator": 115,
+            "total_denominator": 164,
+            "share_of_failures_pct": 6.09,
+            "share_of_total_pct": 4.27
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 90,
+            "failed_denominator": 115,
+            "total_denominator": 164,
+            "share_of_failures_pct": 78.26,
+            "share_of_total_pct": 54.88
+          }
+        }
+      }
+    }
+  },
+  "exp3_headline_reward_scales": {
+    "binary_nonneg_0_to_1": {
+      "num_samples": 257,
+      "denominator": 257,
+      "syntax_hit_count": 247,
+      "pass1_hit_count": 146,
+      "assert_exact_sum": 163.616667,
+      "passed_assertions_total": 494,
+      "total_assertions_total": 776,
+      "syntax_acc_pct": 96.11,
+      "assert_acc_pct": 63.66,
+      "pass_at_1_pct": 56.81,
+      "eval_sec": 2.42,
+      "error_taxonomy": {
+        "total_samples": 257,
+        "passed_all_count": 146,
+        "failed_total_count": 111,
+        "categories": {
+          "syntax_error": {
+            "count": 10,
+            "failed_denominator": 111,
+            "total_denominator": 257,
+            "share_of_failures_pct": 9.01,
+            "share_of_total_pct": 3.89
+          },
+          "undeclared_or_type_error": {
+            "count": 12,
+            "failed_denominator": 111,
+            "total_denominator": 257,
+            "share_of_failures_pct": 10.81,
+            "share_of_total_pct": 4.67
+          },
+          "runtime_crash_or_timeout": {
+            "count": 6,
+            "failed_denominator": 111,
+            "total_denominator": 257,
+            "share_of_failures_pct": 5.41,
+            "share_of_total_pct": 2.33
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 83,
+            "failed_denominator": 111,
+            "total_denominator": 257,
+            "share_of_failures_pct": 74.77,
+            "share_of_total_pct": 32.3
+          }
+        }
+      }
+    },
+    "symmetric_neg1_to_pos1": {
+      "num_samples": 257,
+      "denominator": 257,
+      "syntax_hit_count": 245,
+      "pass1_hit_count": 139,
+      "assert_exact_sum": 154.0,
+      "passed_assertions_total": 466,
+      "total_assertions_total": 776,
+      "syntax_acc_pct": 95.33,
+      "assert_acc_pct": 59.92,
+      "pass_at_1_pct": 54.09,
+      "eval_sec": 2.5,
+      "error_taxonomy": {
+        "total_samples": 257,
+        "passed_all_count": 139,
+        "failed_total_count": 118,
+        "categories": {
+          "syntax_error": {
+            "count": 12,
+            "failed_denominator": 118,
+            "total_denominator": 257,
+            "share_of_failures_pct": 10.17,
+            "share_of_total_pct": 4.67
+          },
+          "undeclared_or_type_error": {
+            "count": 12,
+            "failed_denominator": 118,
+            "total_denominator": 257,
+            "share_of_failures_pct": 10.17,
+            "share_of_total_pct": 4.67
+          },
+          "runtime_crash_or_timeout": {
+            "count": 6,
+            "failed_denominator": 118,
+            "total_denominator": 257,
+            "share_of_failures_pct": 5.08,
+            "share_of_total_pct": 2.33
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 88,
+            "failed_denominator": 118,
+            "total_denominator": 257,
+            "share_of_failures_pct": 74.58,
+            "share_of_total_pct": 34.24
+          }
+        }
+      }
+    },
+    "progressive_nonneg_0_to_1_plus_r": {
+      "num_samples": 257,
+      "denominator": 257,
+      "syntax_hit_count": 255,
+      "pass1_hit_count": 148,
+      "assert_exact_sum": 163.75,
+      "passed_assertions_total": 496,
+      "total_assertions_total": 776,
+      "syntax_acc_pct": 99.22,
+      "assert_acc_pct": 63.72,
+      "pass_at_1_pct": 57.59,
+      "eval_sec": 2.48,
+      "error_taxonomy": {
+        "total_samples": 257,
+        "passed_all_count": 148,
+        "failed_total_count": 109,
+        "categories": {
+          "syntax_error": {
+            "count": 2,
+            "failed_denominator": 109,
+            "total_denominator": 257,
+            "share_of_failures_pct": 1.83,
+            "share_of_total_pct": 0.78
+          },
+          "undeclared_or_type_error": {
+            "count": 12,
+            "failed_denominator": 109,
+            "total_denominator": 257,
+            "share_of_failures_pct": 11.01,
+            "share_of_total_pct": 4.67
+          },
+          "runtime_crash_or_timeout": {
+            "count": 7,
+            "failed_denominator": 109,
+            "total_denominator": 257,
+            "share_of_failures_pct": 6.42,
+            "share_of_total_pct": 2.72
+          },
+          "wrong_output_or_boundary_mismatch": {
+            "count": 88,
+            "failed_denominator": 109,
+            "total_denominator": 257,
+            "share_of_failures_pct": 80.73,
+            "share_of_total_pct": 34.24
+          }
+        }
+      }
+    }
+  },
+  "exp4_headline_error_taxonomy_deepseek_1778": {
+    "zero_shot": {
+      "total_samples": 1778,
+      "passed_all_count": 305,
+      "failed_total_count": 1473,
+      "categories": {
+        "syntax_error": {
+          "count": 966,
+          "failed_denominator": 1473,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 65.58,
+          "share_of_total_pct": 54.33
+        },
+        "undeclared_or_type_error": {
+          "count": 95,
+          "failed_denominator": 1473,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 6.45,
+          "share_of_total_pct": 5.34
+        },
+        "runtime_crash_or_timeout": {
+          "count": 55,
+          "failed_denominator": 1473,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 3.73,
+          "share_of_total_pct": 3.09
+        },
+        "wrong_output_or_boundary_mismatch": {
+          "count": 357,
+          "failed_denominator": 1473,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 24.24,
+          "share_of_total_pct": 20.08
+        }
+      }
+    },
+    "sft": {
+      "total_samples": 1778,
+      "passed_all_count": 687,
+      "failed_total_count": 1091,
+      "categories": {
+        "syntax_error": {
+          "count": 165,
+          "failed_denominator": 1091,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 15.12,
+          "share_of_total_pct": 9.28
+        },
+        "undeclared_or_type_error": {
+          "count": 196,
+          "failed_denominator": 1091,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 17.97,
+          "share_of_total_pct": 11.02
+        },
+        "runtime_crash_or_timeout": {
+          "count": 102,
+          "failed_denominator": 1091,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 9.35,
+          "share_of_total_pct": 5.74
+        },
+        "wrong_output_or_boundary_mismatch": {
+          "count": 628,
+          "failed_denominator": 1091,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 57.56,
+          "share_of_total_pct": 35.32
+        }
+      }
+    },
+    "rl_boolean_success": {
+      "total_samples": 1778,
+      "passed_all_count": 667,
+      "failed_total_count": 1111,
+      "categories": {
+        "syntax_error": {
+          "count": 202,
+          "failed_denominator": 1111,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 18.18,
+          "share_of_total_pct": 11.36
+        },
+        "undeclared_or_type_error": {
+          "count": 215,
+          "failed_denominator": 1111,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 19.35,
+          "share_of_total_pct": 12.09
+        },
+        "runtime_crash_or_timeout": {
+          "count": 95,
+          "failed_denominator": 1111,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 8.55,
+          "share_of_total_pct": 5.34
+        },
+        "wrong_output_or_boundary_mismatch": {
+          "count": 599,
+          "failed_denominator": 1111,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 53.92,
+          "share_of_total_pct": 33.69
+        }
+      }
+    },
+    "rl_boolean_compiler": {
+      "total_samples": 1778,
+      "passed_all_count": 687,
+      "failed_total_count": 1091,
+      "categories": {
+        "syntax_error": {
+          "count": 159,
+          "failed_denominator": 1091,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 14.57,
+          "share_of_total_pct": 8.94
+        },
+        "undeclared_or_type_error": {
+          "count": 209,
+          "failed_denominator": 1091,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 19.16,
+          "share_of_total_pct": 11.75
+        },
+        "runtime_crash_or_timeout": {
+          "count": 108,
+          "failed_denominator": 1091,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 9.9,
+          "share_of_total_pct": 6.07
+        },
+        "wrong_output_or_boundary_mismatch": {
+          "count": 615,
+          "failed_denominator": 1091,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 56.37,
+          "share_of_total_pct": 34.59
+        }
+      }
+    },
+    "rlsf": {
+      "total_samples": 1778,
+      "passed_all_count": 705,
+      "failed_total_count": 1073,
+      "categories": {
+        "syntax_error": {
+          "count": 150,
+          "failed_denominator": 1073,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 13.98,
+          "share_of_total_pct": 8.44
+        },
+        "undeclared_or_type_error": {
+          "count": 172,
+          "failed_denominator": 1073,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 16.03,
+          "share_of_total_pct": 9.67
+        },
+        "runtime_crash_or_timeout": {
+          "count": 104,
+          "failed_denominator": 1073,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 9.69,
+          "share_of_total_pct": 5.85
+        },
+        "wrong_output_or_boundary_mismatch": {
+          "count": 647,
+          "failed_denominator": 1073,
+          "total_denominator": 1778,
+          "share_of_failures_pct": 60.3,
+          "share_of_total_pct": 36.39
+        }
+      }
+    }
+  }
+}

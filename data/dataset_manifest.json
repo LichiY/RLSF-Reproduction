@@ -1,0 +1,801 @@
+{
+  "data_root": "./data",
+  "spoc_testcase_txt_files": 2068,
+  "python_scripts_compliance": [
+    {
+      "script": "build_game24_ext.py",
+      "lines": 279,
+      "clean": true
+    },
+    {
+      "script": "build_llasmol.py",
+      "lines": 289,
+      "clean": true
+    },
+    {
+      "script": "build_spoc.py",
+      "lines": 241,
+      "clean": true
+    },
+    {
+      "script": "download_raw_datasets.py",
+      "lines": 105,
+      "clean": true
+    },
+    {
+      "script": "verify_all_data_and_scripts.py",
+      "lines": 100,
+      "clean": true
+    }
+  ],
+  "files": [
+    {
+      "rel_path": "game24/all_1362.jsonl",
+      "path": "./data/game24/all_1362.jsonl",
+      "records": 1362,
+      "bytes": 294552,
+      "sha256": "a4a1c22711ed857581fc4ba5078c513b51d5618cf7bffdae982f9c91ad6c7595",
+      "schema_keys": [
+        "rank",
+        "idx_0based",
+        "puzzle",
+        "numbers",
+        "amt_seconds",
+        "solved_rate",
+        "sigma_mean_seconds",
+        "sigma_std_seconds"
+      ]
+    },
+    {
+      "rel_path": "game24/prompts.json",
+      "path": "./data/game24/prompts.json",
+      "records": 5,
+      "bytes": 2997,
+      "sha256": "58c60eae8976cd1eb2c454ea10bb6fd610cb77a2bebed6e56a6217ccb388aa86",
+      "schema_keys": [
+        "standard_prompt",
+        "cot_prompt",
+        "propose_prompt",
+        "value_prompt",
+        "value_last_step_prompt"
+      ]
+    },
+    {
+      "rel_path": "game24/test_901_1000.jsonl",
+      "path": "./data/game24/test_901_1000.jsonl",
+      "records": 100,
+      "bytes": 33560,
+      "sha256": "b9dfadfcb11e682c0a90c7127ae037b2d972c8827621825782a3a08d24d8977c",
+      "schema_keys": [
+        "rank",
+        "idx_0based",
+        "puzzle",
+        "numbers",
+        "amt_seconds",
+        "solved_rate",
+        "sigma_mean_seconds",
+        "sigma_std_seconds",
+        "gold_expression",
+        "gold_tot_steps"
+      ]
+    },
+    {
+      "rel_path": "game24/train_800_900.jsonl",
+      "path": "./data/game24/train_800_900.jsonl",
+      "records": 101,
+      "bytes": 33618,
+      "sha256": "bc2be398984b711152857b9c9b8ef8a2101367818ff36e6edc694025196023af",
+      "schema_keys": [
+        "rank",
+        "idx_0based",
+        "puzzle",
+        "numbers",
+        "amt_seconds",
+        "solved_rate",
+        "sigma_mean_seconds",
+        "sigma_std_seconds",
+        "gold_expression",
+        "gold_tot_steps"
+      ]
+    },
+    {
+      "rel_path": "game24/train_801_900.jsonl",
+      "path": "./data/game24/train_801_900.jsonl",
+      "records": 100,
+      "bytes": 33279,
+      "sha256": "3121a18129ad05d222820223dce8c40aaf011a3ca00fa0869b44498c663b29b7",
+      "schema_keys": [
+        "rank",
+        "idx_0based",
+        "puzzle",
+        "numbers",
+        "amt_seconds",
+        "solved_rate",
+        "sigma_mean_seconds",
+        "sigma_std_seconds",
+        "gold_expression",
+        "gold_tot_steps"
+      ]
+    },
+    {
+      "rel_path": "ext_hard24/test_1001_1100.jsonl",
+      "path": "./data/ext_hard24/test_1001_1100.jsonl",
+      "records": 100,
+      "bytes": 33646,
+      "sha256": "08936c9e2715c7720b86f4f6d6cacb559bf2210457c688f8a8ac9c23f92177f8",
+      "schema_keys": [
+        "rank",
+        "idx_0based",
+        "puzzle",
+        "numbers",
+        "amt_seconds",
+        "solved_rate",
+        "sigma_mean_seconds",
+        "sigma_std_seconds",
+        "gold_expression",
+        "gold_tot_steps"
+      ]
+    },
+    {
+      "rel_path": "spoc/cpp_preamble.json",
+      "path": "./data/spoc/cpp_preamble.json",
+      "records": 6,
+      "bytes": 1224,
+      "sha256": "22a82381cf7b144911d808c6a7b4a7a6afbfdb9c5f023251067608f8ab715f9a",
+      "schema_keys": [
+        "num_include_directives",
+        "headers",
+        "using_line",
+        "preamble_text",
+        "preamble_line_count",
+        "error_line_zero_based_offset_formula"
+      ]
+    },
+    {
+      "rel_path": "spoc/testp_eval_subset_200.jsonl",
+      "path": "./data/spoc/testp_eval_subset_200.jsonl",
+      "records": 200,
+      "bytes": 580325,
+      "sha256": "16841a400b9d640e8869e7497760dbb3deab43a9d7e59e211759e709ad43e0e6",
+      "schema_keys": [
+        "probid",
+        "subid",
+        "workerid",
+        "num_lines",
+        "pseudocode",
+        "prompt",
+        "gold_code",
+        "testcase_file",
+        "num_testcases"
+      ]
+    },
+    {
+      "rel_path": "spoc/testp_full.jsonl",
+      "path": "./data/spoc/testp_full.jsonl",
+      "records": 1778,
+      "bytes": 4972995,
+      "sha256": "6cb43b6b8cb09583921de696571d52e12d9f8b1103abfc132fe566e1b4a386ba",
+      "schema_keys": [
+        "probid",
+        "subid",
+        "workerid",
+        "num_lines",
+        "pseudocode",
+        "prompt",
+        "gold_code",
+        "testcase_file",
+        "num_testcases"
+      ]
+    },
+    {
+      "rel_path": "spoc/train_controlled_600.jsonl",
+      "path": "./data/spoc/train_controlled_600.jsonl",
+      "records": 600,
+      "bytes": 1025312,
+      "sha256": "0d6d432ab8449522fe432baa45de359c239eea711295b3b6cf71a3d6a5184fb0",
+      "schema_keys": [
+        "probid",
+        "subid",
+        "workerid",
+        "num_lines",
+        "pseudocode",
+        "prompt",
+        "gold_code",
+        "testcase_file",
+        "num_testcases"
+      ]
+    },
+    {
+      "rel_path": "spoc/train_full.jsonl",
+      "path": "./data/spoc/train_full.jsonl",
+      "records": 14548,
+      "bytes": 27367548,
+      "sha256": "b5e1f2ef263dfe202383b693ba0f09f93c080bb58c82bd2e6e1ffd0567391089",
+      "schema_keys": [
+        "probid",
+        "subid",
+        "workerid",
+        "num_lines",
+        "pseudocode",
+        "prompt",
+        "gold_code",
+        "testcase_file",
+        "num_testcases"
+      ]
+    },
+    {
+      "rel_path": "llasmol/chemistry_eval_spec.json",
+      "path": "./data/llasmol/chemistry_eval_spec.json",
+      "records": 4,
+      "bytes": 758,
+      "sha256": "425ae4a4185dac7640deaf5b9e2b5c092cbbf80b7ef1be9710203b9bdcc41900",
+      "schema_keys": [
+        "tasks",
+        "core_tags",
+        "semicolon_to_dot_before_rdkit",
+        "note"
+      ]
+    },
+    {
+      "rel_path": "llasmol/forward_synthesis/multi_test.jsonl",
+      "path": "./data/llasmol/forward_synthesis/multi_test.jsonl",
+      "records": 1226,
+      "bytes": 1141319,
+      "sha256": "dd135e261b6672e7fbe672807ef6c150db3593978699e3cc6942e093868a71c1",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/forward_synthesis/multi_train.jsonl",
+      "path": "./data/llasmol/forward_synthesis/multi_train.jsonl",
+      "records": 12760,
+      "bytes": 11968978,
+      "sha256": "3097a9a706b4b43f9b91a1164497fe667c6c25254af5c15918bb4ebedb859812",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/forward_synthesis/multi_val.jsonl",
+      "path": "./data/llasmol/forward_synthesis/multi_val.jsonl",
+      "records": 581,
+      "bytes": 537086,
+      "sha256": "6394cf855ec4d30fd89a87189d7e6e099a7aabf77a072435135ecdc7e9279778",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/forward_synthesis/orig_test_full.jsonl",
+      "path": "./data/llasmol/forward_synthesis/orig_test_full.jsonl",
+      "records": 4062,
+      "bytes": 2992597,
+      "sha256": "acfb332c3d9a2d4adfe7c93901995457634865764573cd6b487352b6f18da67c",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "gold_outputs"
+      ]
+    },
+    {
+      "rel_path": "llasmol/forward_synthesis/orig_test_subset_200.jsonl",
+      "path": "./data/llasmol/forward_synthesis/orig_test_subset_200.jsonl",
+      "records": 200,
+      "bytes": 147013,
+      "sha256": "adcdbcefab3c0643f818cd5a5af46d63e51ec25e55889bb5d4f0943a55eb3bd9",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "gold_outputs"
+      ]
+    },
+    {
+      "rel_path": "llasmol/forward_synthesis/test_controlled_200.jsonl",
+      "path": "./data/llasmol/forward_synthesis/test_controlled_200.jsonl",
+      "records": 200,
+      "bytes": 199002,
+      "sha256": "ec8281e2d26eb947548f18cf2ec851941cd238d457331bbb72efae4005a435e0",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/forward_synthesis/train_controlled_600.jsonl",
+      "path": "./data/llasmol/forward_synthesis/train_controlled_600.jsonl",
+      "records": 600,
+      "bytes": 565615,
+      "sha256": "ee7b7866404a9e6dc6eec80e00d0219c292607292404234c0cd649790aaa2465",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/molecule_generation/multi_test.jsonl",
+      "path": "./data/llasmol/molecule_generation/multi_test.jsonl",
+      "records": 139,
+      "bytes": 271766,
+      "sha256": "38efc3c6d1f23143774bd231fadfab2801c0f0ccd7b2e0a62c584d9d03e589ce",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/molecule_generation/multi_train.jsonl",
+      "path": "./data/llasmol/molecule_generation/multi_train.jsonl",
+      "records": 2067,
+      "bytes": 8692945,
+      "sha256": "7657913f084620fecb22c572d5551f07590b8df535a76b1c82be59b0bd66bba5",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/molecule_generation/multi_val.jsonl",
+      "path": "./data/llasmol/molecule_generation/multi_val.jsonl",
+      "records": 70,
+      "bytes": 121591,
+      "sha256": "2feef11702249bc59b26c28382ab221533fd06feb82d98ddf91d069ccb2664a9",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/molecule_generation/orig_test_full.jsonl",
+      "path": "./data/llasmol/molecule_generation/orig_test_full.jsonl",
+      "records": 2493,
+      "bytes": 3121824,
+      "sha256": "f0df9089a774b0a870d8ef53cf5ef745e6e973f2c14123de325c9ca82d4bcbf6",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "gold_outputs"
+      ]
+    },
+    {
+      "rel_path": "llasmol/molecule_generation/orig_test_subset_200.jsonl",
+      "path": "./data/llasmol/molecule_generation/orig_test_subset_200.jsonl",
+      "records": 200,
+      "bytes": 247497,
+      "sha256": "18e2c8c113e41d87d817b1606804e9f7278c398649843bf6cff3d1ca43c0e7e5",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "gold_outputs"
+      ]
+    },
+    {
+      "rel_path": "llasmol/molecule_generation/test_controlled_200.jsonl",
+      "path": "./data/llasmol/molecule_generation/test_controlled_200.jsonl",
+      "records": 200,
+      "bytes": 247497,
+      "sha256": "18e2c8c113e41d87d817b1606804e9f7278c398649843bf6cff3d1ca43c0e7e5",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "gold_outputs"
+      ]
+    },
+    {
+      "rel_path": "llasmol/molecule_generation/train_controlled_600.jsonl",
+      "path": "./data/llasmol/molecule_generation/train_controlled_600.jsonl",
+      "records": 600,
+      "bytes": 2415802,
+      "sha256": "833817341afd283595362f4c89146387d568ad5a6823a681214024b8bb9e7f7b",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/retrosynthesis/multi_test.jsonl",
+      "path": "./data/llasmol/retrosynthesis/multi_test.jsonl",
+      "records": 6701,
+      "bytes": 5921604,
+      "sha256": "543b753367e9c8479606dd867cfb99238e56a493847f65d8ddf5d1b6b8764b6b",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/retrosynthesis/multi_train.jsonl",
+      "path": "./data/llasmol/retrosynthesis/multi_train.jsonl",
+      "records": 73909,
+      "bytes": 62954926,
+      "sha256": "d798a77049b6ea6723e929578bb0ff842325005eb305553f3886acb5765b2464",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/retrosynthesis/multi_val.jsonl",
+      "path": "./data/llasmol/retrosynthesis/multi_val.jsonl",
+      "records": 3382,
+      "bytes": 2707385,
+      "sha256": "32474e2b67015b5451d4e8cdc90e9b969eb4d6282029ba60f07bbbc0366b49b8",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/retrosynthesis/orig_test_full.jsonl",
+      "path": "./data/llasmol/retrosynthesis/orig_test_full.jsonl",
+      "records": 4156,
+      "bytes": 2837977,
+      "sha256": "b94b02be65d3c5bffc0fd7e2fb8b5e13850b3f5bfbcc990cbabff88d65d38b1a",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "gold_outputs"
+      ]
+    },
+    {
+      "rel_path": "llasmol/retrosynthesis/orig_test_subset_200.jsonl",
+      "path": "./data/llasmol/retrosynthesis/orig_test_subset_200.jsonl",
+      "records": 200,
+      "bytes": 137446,
+      "sha256": "bdc86439758ebf2c1127a6028af0cd454b7901ad81651ddab534747d7a11cdd4",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "gold_outputs"
+      ]
+    },
+    {
+      "rel_path": "llasmol/retrosynthesis/test_controlled_200.jsonl",
+      "path": "./data/llasmol/retrosynthesis/test_controlled_200.jsonl",
+      "records": 200,
+      "bytes": 631605,
+      "sha256": "f937b5774362e264c76f8a5355fa22d086f3ded768630f6151c126364f8417bc",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "llasmol/retrosynthesis/train_controlled_600.jsonl",
+      "path": "./data/llasmol/retrosynthesis/train_controlled_600.jsonl",
+      "records": 600,
+      "bytes": 525109,
+      "sha256": "c012e0b58ba5e2133dac4a29f670c51d9c175692d95e475b291f231f5fccfb9e",
+      "schema_keys": [
+        "sample_id",
+        "task",
+        "orig_split",
+        "raw_idx",
+        "raw_input",
+        "raw_output",
+        "prompt",
+        "target_response",
+        "canonical_smiles",
+        "canonical_input_key",
+        "gold_outputs",
+        "appendix_b_split"
+      ]
+    },
+    {
+      "rel_path": "ext_mbpp/full_prompt.jsonl",
+      "path": "./data/ext_mbpp/full_prompt.jsonl",
+      "records": 10,
+      "bytes": 5489,
+      "sha256": "2cd9ad9ccc913e41558e7ee958b7503d9077e502fd7922e5ebc98f6bac493803",
+      "schema_keys": [
+        "task_id",
+        "text",
+        "code",
+        "test_list",
+        "test_setup_code",
+        "challenge_test_list"
+      ]
+    },
+    {
+      "rel_path": "ext_mbpp/full_test.jsonl",
+      "path": "./data/ext_mbpp/full_test.jsonl",
+      "records": 500,
+      "bytes": 293358,
+      "sha256": "8478a56b5daea733256fff11a2998234cd6e100cd20894093ea41c8d89459fda",
+      "schema_keys": [
+        "task_id",
+        "text",
+        "code",
+        "test_list",
+        "test_setup_code",
+        "challenge_test_list"
+      ]
+    },
+    {
+      "rel_path": "ext_mbpp/full_train.jsonl",
+      "path": "./data/ext_mbpp/full_train.jsonl",
+      "records": 374,
+      "bytes": 213530,
+      "sha256": "d8752f39355326355c984a677db9d77aab62c9f32121cb6c5c8b8de306905c58",
+      "schema_keys": [
+        "task_id",
+        "text",
+        "code",
+        "test_list",
+        "test_setup_code",
+        "challenge_test_list"
+      ]
+    },
+    {
+      "rel_path": "ext_mbpp/full_validation.jsonl",
+      "path": "./data/ext_mbpp/full_validation.jsonl",
+      "records": 90,
+      "bytes": 51301,
+      "sha256": "aeded3158024aafbdfcb71210c4b679a4586b3c4b441e60dc3c51ef3369ea812",
+      "schema_keys": [
+        "task_id",
+        "text",
+        "code",
+        "test_list",
+        "test_setup_code",
+        "challenge_test_list"
+      ]
+    },
+    {
+      "rel_path": "ext_mbpp/sanitized_prompt.jsonl",
+      "path": "./data/ext_mbpp/sanitized_prompt.jsonl",
+      "records": 7,
+      "bytes": 3709,
+      "sha256": "c7560087b44c9aafec071889343884792af530bd7e7049d746bfb2cefbf29792",
+      "schema_keys": [
+        "task_id",
+        "prompt",
+        "code",
+        "test_imports",
+        "test_imports_joined",
+        "test_list"
+      ]
+    },
+    {
+      "rel_path": "ext_mbpp/sanitized_test.jsonl",
+      "path": "./data/ext_mbpp/sanitized_test.jsonl",
+      "records": 257,
+      "bytes": 143184,
+      "sha256": "c9bf520f0adb6fbee3c392e2e291c2866432aff25efac433e7e53941443045f3",
+      "schema_keys": [
+        "task_id",
+        "prompt",
+        "code",
+        "test_imports",
+        "test_imports_joined",
+        "test_list"
+      ]
+    },
+    {
+      "rel_path": "ext_mbpp/sanitized_train.jsonl",
+      "path": "./data/ext_mbpp/sanitized_train.jsonl",
+      "records": 120,
+      "bytes": 69139,
+      "sha256": "ee178e80421aed4db2142e7dbd4f82946052c803b8a567b76a4b8abebfb4f6ea",
+      "schema_keys": [
+        "task_id",
+        "prompt",
+        "code",
+        "test_imports",
+        "test_imports_joined",
+        "test_list"
+      ]
+    },
+    {
+      "rel_path": "ext_mbpp/sanitized_validation.jsonl",
+      "path": "./data/ext_mbpp/sanitized_validation.jsonl",
+      "records": 43,
+      "bytes": 22134,
+      "sha256": "3da284d8bd2dcddda461cf4a7c8e28d578506e20bde1abfd45a0a0cfcb670287",
+      "schema_keys": [
+        "task_id",
+        "prompt",
+        "code",
+        "test_imports",
+        "test_imports_joined",
+        "test_list"
+      ]
+    },
+    {
+      "rel_path": "ext_humaneval/test.jsonl",
+      "path": "./data/ext_humaneval/test.jsonl",
+      "records": 164,
+      "bytes": 214315,
+      "sha256": "b2adeeae8b383b6f0c615746a397f25c8abe44da4afb29cd10e6c4bbf0463fd3",
+      "schema_keys": [
+        "task_id",
+        "prompt",
+        "canonical_solution",
+        "test",
+        "entry_point"
+      ]
+    }
+  ]
+}

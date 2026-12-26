@@ -1,0 +1,123 @@
+{
+  "google/gemma-2b-it": {
+    "path": "./models/google--gemma-2b-it",
+    "snapshot_path": "./models/google--gemma-2b-it",
+    "models_dir_entry": "./models/google--gemma-2b-it",
+    "role": "existing_math_base",
+    "architectures": [
+      "GemmaForCausalLM"
+    ],
+    "vocab_size": 256000,
+    "fast_tokenizer": true
+  },
+  "unsloth/gemma-2b-it": {
+    "path": "./models/google--gemma-2b-it",
+    "snapshot_path": "./models/google--gemma-2b-it",
+    "models_dir_entry": "./models/google--gemma-2b-it",
+    "role": "existing_math_base_alias",
+    "architectures": [
+      "GemmaForCausalLM"
+    ],
+    "vocab_size": 256000,
+    "fast_tokenizer": true
+  },
+  "deepseek-ai/deepseek-coder-1.3b-base": {
+    "path": "./models/deepseek-ai--deepseek-coder-1.3b-base",
+    "snapshot_path": "./models/deepseek-ai--deepseek-coder-1.3b-base",
+    "models_dir_entry": "./models/deepseek-ai--deepseek-coder-1.3b-base",
+    "role": "existing_code_base",
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "vocab_size": 32022,
+    "fast_tokenizer": true
+  },
+  "facebook/galactica-1.3b": {
+    "path": "./models/facebook--galactica-1.3b",
+    "snapshot_path": "./models/facebook--galactica-1.3b",
+    "models_dir_entry": "./models/facebook--galactica-1.3b",
+    "role": "existing_chem_base",
+    "architectures": [
+      "OPTForCausalLM"
+    ],
+    "vocab_size": 50000,
+    "fast_tokenizer": true
+  },
+  "google/codegemma-2b": {
+    "path": "./models/google--codegemma-2b",
+    "snapshot_path": "./models/google--codegemma-2b",
+    "models_dir_entry": "./models/google--codegemma-2b",
+    "role": "new_paper_table3_code_base",
+    "architectures": [
+      "GemmaForCausalLM"
+    ],
+    "vocab_size": 256000,
+    "fast_tokenizer": true
+  },
+  "stabilityai/stable-code-instruct-3b": {
+    "path": "./models/stabilityai--stable-code-instruct-3b",
+    "snapshot_path": "./models/stabilityai--stable-code-instruct-3b",
+    "models_dir_entry": "./models/stabilityai--stable-code-instruct-3b",
+    "role": "new_paper_table3_code_base",
+    "architectures": [
+      "StableLmForCausalLM"
+    ],
+    "vocab_size": 50299,
+    "fast_tokenizer": true
+  },
+  "mistralai/Mistral-7B-v0.1": {
+    "path": "./models/mistralai--Mistral-7B-v0.1",
+    "snapshot_path": "./models/mistralai--Mistral-7B-v0.1",
+    "models_dir_entry": "./models/mistralai--Mistral-7B-v0.1",
+    "role": "new_paper_table1_general_7b_base",
+    "architectures": [
+      "MistralForCausalLM"
+    ],
+    "vocab_size": 32000,
+    "fast_tokenizer": true
+  },
+  "Qwen/Qwen2.5-Coder-1.5B-Instruct": {
+    "path": "./models/Qwen--Qwen2.5-Coder-1.5B-Instruct",
+    "snapshot_path": "./models/Qwen--Qwen2.5-Coder-1.5B-Instruct",
+    "models_dir_entry": "./models/Qwen--Qwen2.5-Coder-1.5B-Instruct",
+    "role": "new_open_code_base",
+    "architectures": [
+      "Qwen2ForCausalLM"
+    ],
+    "vocab_size": 151665,
+    "fast_tokenizer": true
+  },
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "path": "./models/Qwen--Qwen2.5-7B-Instruct",
+    "snapshot_path": "./models/Qwen--Qwen2.5-7B-Instruct",
+    "models_dir_entry": "./models/Qwen--Qwen2.5-7B-Instruct",
+    "role": "new_open_general_7b_base",
+    "architectures": [
+      "Qwen2ForCausalLM"
+    ],
+    "vocab_size": 151665,
+    "fast_tokenizer": true
+  },
+  "deepseek-ai/deepseek-coder-1.3b-instruct": {
+    "path": "./models/deepseek-ai--deepseek-coder-1.3b-instruct",
+    "snapshot_path": "./models/deepseek-ai--deepseek-coder-1.3b-instruct",
+    "models_dir_entry": "./models/deepseek-ai--deepseek-coder-1.3b-instruct",
+    "role": "open_code_instruct_base",
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "vocab_size": 32022,
+    "fast_tokenizer": true
+  },
+  "deepseek-ai/deepseek-coder-6.7b-instruct": {
+    "path": "./models/deepseek-ai--deepseek-coder-6.7b-instruct",
+    "snapshot_path": "./models/deepseek-ai--deepseek-coder-6.7b-instruct",
+    "models_dir_entry": "./models/deepseek-ai--deepseek-coder-6.7b-instruct",
+    "role": "open_code_7b_instruct_base",
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "vocab_size": 32022,
+    "fast_tokenizer": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tasks": [
+    "molecule_generation",
+    "forward_synthesis",
+    "retrosynthesis"
+  ],
+  "core_tags": {
+    "molecule_generation": {
+      "input": [
+        null,
+        null
+      ],
+      "output": [
+        "<SMILES>",
+        "</SMILES>"
+      ]
+    },
+    "forward_synthesis": {
+      "input": [
+        "<SMILES>",
+        "</SMILES>"
+      ],
+      "output": [
+        "<SMILES>",
+        "</SMILES>"
+      ]
+    },
+    "retrosynthesis": {
+      "input": [
+        "<SMILES>",
+        "</SMILES>"
+      ],
+      "output": [
+        "<SMILES>",
+        "</SMILES>"
+      ]
+    }
+  },
+  "semicolon_to_dot_before_rdkit": true,
+  "note": "Replace ';' with '.' in SMILES strings before invoking Chem.MolFromSmiles as specified in LlaSMol config."
+}

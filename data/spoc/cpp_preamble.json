@@ -1,0 +1,30 @@
+{
+  "num_include_directives": 21,
+  "headers": [
+    "#include <iostream>",
+    "#include <iomanip>",
+    "#include <sstream>",
+    "#include <cstdio>",
+    "#include <cstdlib>",
+    "#include <cmath>",
+    "#include <cstring>",
+    "#include <cctype>",
+    "#include <climits>",
+    "#include <cassert>",
+    "#include <string>",
+    "#include <vector>",
+    "#include <deque>",
+    "#include <queue>",
+    "#include <stack>",
+    "#include <set>",
+    "#include <map>",
+    "#include <unordered_set>",
+    "#include <unordered_map>",
+    "#include <bitset>",
+    "#include <algorithm>"
+  ],
+  "using_line": "using namespace std;",
+  "preamble_text": "#include <iostream>\n#include <iomanip>\n#include <sstream>\n#include <cstdio>\n#include <cstdlib>\n#include <cmath>\n#include <cstring>\n#include <cctype>\n#include <climits>\n#include <cassert>\n#include <string>\n#include <vector>\n#include <deque>\n#include <queue>\n#include <stack>\n#include <set>\n#include <map>\n#include <unordered_set>\n#include <unordered_map>\n#include <bitset>\n#include <algorithm>\nusing namespace std;\n",
+  "preamble_line_count": 22,
+  "error_line_zero_based_offset_formula": "generated_line_idx_0based = gpp_reported_1based_line - 23"
+}
